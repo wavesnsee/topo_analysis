@@ -52,7 +52,7 @@ def open_sporadic_topos(ls_spor_topos, epsg):
 
     for i, f in enumerate(ls_spor_topos):
         # create rio object
-        src = rasterio.open(f, 'r+')
+        src = rasterio.open(f, 'r+', IGNORE_COG_LAYOUT_BREAK="YES")
 
         # set crs if necessary
         if src.crs is None:
