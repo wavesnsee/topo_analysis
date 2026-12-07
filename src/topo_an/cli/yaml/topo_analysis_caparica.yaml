@@ -1,0 +1,36 @@
+wavecams_topos:
+  dir: '/home/florent/Projects/Caparica/ALL_CAMS/topographies/monthly/ascii/'
+  ref: '/home/florent/Projects/Caparica/ALL_CAMS/topographies/monthly/ascii/topography_merged_20260116.asc'
+  epsg: '3763'
+  zmin: 0
+  zmax: 4
+sporadic_topos:
+  date: [
+    '2026-04-24',
+    '2026-07-15',
+  ]
+  name: [
+          'dem spring 2026',
+          'dem summer 2026',
+  ]
+  files: [
+           '/home/florent/Projects/Caparica/dem/LTHCACO1_20260422_20260427_DEM.tif',
+           '/home/florent/Projects/Caparica/dem/2026/LTHCACO1_202607_DEM.tif'
+  ]
+  ref: '/home/florent/Projects/Caparica/dem/LTHCACO1_20260422_20260427_DEM.tif'
+  t_ref: '2026-04-24'
+  epsg: '3763'
+  roi: '/home/florent/Projects/Caparica/dem/roi_lidar.gpkg'
+outdir: '/home/florent/Projects/Caparica/topo_analysis/monthly/'
+validation:
+  pairs:
+  - sporadic: '/home/florent/Projects/Caparica/dem/LTHCACO1_20260422_20260427_DEM.tif'
+    t_sporadic: '2026-04-24'
+    wavecams: '/home/florent/Projects/Caparica/ALL_CAMS/topographies/monthly/ascii/topography_merged_20260415.asc'
+  - sporadic: '/home/florent/Projects/Caparica/dem/2026/LTHCACO1_202607_DEM.tif'
+    t_sporadic: '2026-07-15'
+    wavecams: '/home/florent/Projects/Caparica/ALL_CAMS/topographies/monthly/ascii/topography_merged_20260716.asc'
+  roi_val: '/home/florent/Projects/Caparica/dem/roi_validation.gpkg'
+  outdir: '/home/florent/Projects/Caparica/topo_analysis//validation/topo/'
+
+  

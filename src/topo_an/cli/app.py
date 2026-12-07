@@ -16,7 +16,8 @@ class WcamsTopos(BaseModel):
     dir: Path
     epsg: int
     ref: Path
-
+    zmin: float
+    zmax: float
 
 class SporadicTopos(BaseModel):
     date: list[str]
@@ -74,7 +75,7 @@ def main(
         # Run topo analysis
         analysis.main(conf)
         # Run topo validation
-        validation.main(conf)
+        # validation.main(conf)
 
 
     except Exception as e:  # noqa: BLE001

@@ -22,11 +22,13 @@ def run_wcams(wavecams_topos, outdir):
     z_ref, left_r, bottom_r, right_r, top_r = reproject_rasters([wc_rio_topo_ref])
 
     # plot wavecams topographies
-    layout_h = plot_topos(z, left, bottom, right, top, wc_dates, low=-3, high=4, name='WAVECAMS')
+    zmin = wavecams_topos.zmin
+    zmax = wavecams_topos.zmax
+    layout_h = plot_topos(z, left, bottom, right, top, wc_dates, low=zmin, high=zmax, name='WAVECAMS')
 
     # plot reference topography
-    layout_h_ref = plot_topos(z_ref, left_r, bottom_r, right_r, top_r, [t_ref], low=-3, high=4, name='WAVECAMS',
-                              type='topo_ref')
+    layout_h_ref = plot_topos(z_ref, left_r, bottom_r, right_r, top_r, [t_ref], low=zmin, high=zmax,
+                              name='WAVECAMS', type='topo_ref')
 
     # wavecams' topography names
     wc_names = ['WAVECAMS' for i in range(len(wc_rio_topos))]

@@ -1,9 +1,11 @@
 wavecams_topos:
-  dir: '/home/florent/Projects/Etretat/ALL_CAMS/topographies/t_window_182_tstep_90/ascii/'
-#  dir: '/home/florent/Projects/Etretat/ALL_CAMS/topographies/monthly/ascii/'
-  ref: '/home/florent/Projects/Etretat/ALL_CAMS/topographies/t_window_182_tstep_90/ascii/topography_merged_20180929.asc'
-#  ref: '/home/florent/Projects/Etretat/ALL_CAMS/topographies/monthly/ascii/topography_merged_20181016.asc'
+#  dir: '/home/florent/Projects/Etretat/ALL_CAMS/topographies/t_window_182_tstep_90/ascii/'
+  dir: '/home/florent/Projects/Etretat/ALL_CAMS/topographies/monthly/ascii/'
+#  ref: '/home/florent/Projects/Etretat/ALL_CAMS/topographies/t_window_182_tstep_90/ascii/topography_merged_20180929.asc'
+  ref: '/home/florent/Projects/Etretat/ALL_CAMS/topographies/monthly/ascii/topography_merged_20181016.asc'
   epsg: '32631'
+  zmin: -3
+  zmax: 4
 sporadic_topos:
   date: [
     '2017-08-21 17:10',
@@ -27,8 +29,8 @@ sporadic_topos:
   t_ref: '2017-08-21 17:10'
   epsg: '2154'
   roi: '/home/florent/Projects/Etretat/lidarhd/roi_lidar.gpkg'
-outdir: '/home/florent/Projects/Etretat/ALL_CAMS/topo_analysis_t_window_182_tstep_90/'
-#outdir: '/home/florent/Projects/Etretat/ALL_CAMS/topo_analysis_monthly/'
+#outdir: '/home/florent/Projects/Etretat/ALL_CAMS/topo_analysis_t_window_182_tstep_90/'
+outdir: '/home/florent/Projects/Etretat/ALL_CAMS/topo_analysis_monthly/'
 validation:
   pairs:
   - sporadic: '/home/florent/Projects/Etretat/drone_photog/2020_09_11/ROLNHDF_LAS-SOL_0498_6961_20200911-20200917_RGF93-L93_IGN69.tif'
@@ -40,3 +42,4 @@ validation:
   roi_val: '/home/florent/Projects/Etretat/Geodesie/validation/roi_validation.gpkg'
   outdir: '/home/florent/Projects/Etretat/validation/'
 
+  
